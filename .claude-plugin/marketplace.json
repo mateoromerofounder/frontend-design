@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "frontend-design",
+  "owner": {
+    "name": "mateoromerofounder"
+  },
+  "plugins": [
+    {
+      "name": "frontend-design",
+      "source": "./",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "development",
+      "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/frontend-design"
+    }
+  ]
+}
